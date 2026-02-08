@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="assets/css/styleslogin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&family=Montserrat:wght@700&display=swap"
+        rel="stylesheet">
+
+    <title>Alke Wallet/Iniciar sesión</title>
+    
+</head>
+
+<body>
+    <header class="py-3">
+        <div class="container">
+            <div class="d-flex align-items-center gap-3">
+                <img src="assets/imagenes/AlkeW.png" alt="logo" class="logo-img">
+                <h1 class="m-0">Alke Wallet</h1> <!-- Tamaño: 32px o 40 px, Fuente: Montserrat, Disposición: al medio-->
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <main>
+        <section class="container d-flex justify-content-center align-items-center gap-5 py-5 layout">
+            <div class="d-flex flex-column align-items-center text-center">
+                <h2>Iniciar sesión</h2>
+                <img src="assets/imagenes/dinero.png" alt="edificios" class="hero-img">
+            </div>
+
+            <div class="form-box d-flex flex-column align-items-center gap-4 p-4">
+                <p>Ingresa tus datos para iniciar sesión</p>
+                <!-- Tamaño:16px – 18px  , Fuente: Roboto, Disposición: izquierda-->
+
+                <form class="d-flex flex-column align-items-center gap-3 w-100">
+                    <!-- Tamaño:16px – 18px  , Fuente: Roboto, Disposición: al medio-->
+
+                    <div class="col-md-6">
+                        <label class="form-label" for="usuario">Usuario</label>
+                        <input class="form-control" type="text" id="usuario" name="usuario"
+                            placeholder="Ingrese usuario" required>
+                    </div>
+
+
+                    <div class="col-md-6">
+                        <label class="from-label" for="contraseña">Contraseña</label>
+                        <input class="form-control" type="password" id="contraseña" name="contraseña"
+                            placeholder="Ingrese contraseña" required>
+                    </div>
+
+                    <div class="d-flex justify-content-end">
+                        <button type="button" class="btn btn-primary" id="btnLogin">
+                            Aceptar
+                        </button>
+                        <!--<button class="btn btn-primary">Aceptar</button>
+                        el profe le puso un input, tipo submit-->
+                    </div>
+                </form>
+                <p>No tienes cuenta? <a href="regístrate">Regístrate</a></p>
+                <!-- Tamaño:14px – 16px  , Fuente: Roboto, Disposición: al medio -->
+            </div>
+        </section>
+    </main>
+    <footer class="text-center fs-6 my-3 text-light">
+        &copy;2026 Alke Wallet
+        <!-- Tamaño: - 12px y 14px (luego en css se puede alternar el tamaño) , Fuente: Roboto, Disposición: izquierda-->
+    </footer>
+    <script src="assets/js/login.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

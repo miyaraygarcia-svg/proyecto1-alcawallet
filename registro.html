@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/stylesreg.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&family=Montserrat:wght@700&display=swap"
+        rel="stylesheet">
+
+    <title>Alke Wallet/Registro</title>
+
+</head>
+
+<body>
+    <header class="py-3">
+        <div class="container">
+            <div class="d-flex align-items-center gap-3">
+                <img src="assets/imagenes/AlkeW.png" alt="logo" class="logo-img">
+                <h1 class="m-0">Alke Wallet</h1> <!-- Tamaño: 32px o 40 px, Fuente: Montserrat, Disposición: al medio-->
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="d-flex flex-column align-items-center gap-3 min-vh-75 container rounded p-5 my-4">
+
+            <h2 class="text-center"> Crea tu cuenta en Alke Wallet</h2>
+            <!-- Tamaño:24px – 32px , Fuente: Montserrat o Roboto, Disposición: Izquierda-->
+
+            <p class="fs-5 mt-3 text-center"> Regístrate en pocos pasos y accede a una plataforma diseñada para
+                administrar tu dinero de manera fácil y segura.</p>
+            <!-- Tamaño:16px – 18px  , Fuente: Roboto, Disposición: al medio-->
+
+
+            <form class="row g-3" id="formRegistro">
+
+                <div class="col-md-6">
+                    <label for="nombre" class="form-label">Nombre</label>
+                    <input type="text" class="form-control" placeholder="Ingresar nombre" aria-label="Nombre" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="apellido" class="form-label">Apellido</label>
+                    <input type="text" class="form-control" placeholder="Ingresar apellido" aria-label="Apellido"
+                        required>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="documento" class="form-label"> Documento de identidad</label>
+                    <input type="number" class="form-control" placeholder="Ingresar documento de identidad "
+                        aria-label="documento" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="fecha" class="form-label">Fecha de nacimiento</label>
+                    <input type="date" class="form-control" placeholder="Ingresar fecha de nacimiento"
+                        aria-label="fecha" required>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Ingresar email" required>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="telefono" class="form-label">Telefono</label>
+                    <input type="number" class="form-control" id="telefono" placeholder="Numero de teléfono" required>
+                </div>
+
+
+                <div class="col-md-6">
+                    <label for="password" class="form-label">Contraseña</label>
+                    <input type="password" class="form-control" id="password" placeholder="Ingresar contraseña"
+                        required>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="confirm password" class="form-label"> Confirmar contraseña</label>
+                    <input type="password" class="form-control" id=" confirmPassword"
+                        placeholder="Ingresar de nuevo contraseña" required>
+                </div>
+
+                <div class="col-12">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="gridCheck">
+                        <label class="form-check-label" for="gridCheck">
+                            Términos y condiciones
+                        </label>
+                    </div>
+                </div>
+                <div class="col-12 text-end">
+                    <button type="submit" class="btn btn-primary" id="btnRegistro">Sign in</button>
+                </div>
+            </form>
+
+        </section>
+
+    </main>
+    <footer class="text-center fs-6 my-3">
+
+        &copy;2026 Alke Wallet
+        <!-- Tamaño: - 12px y 14px (luego en css se puede alternar el tamaño) , Fuente: Roboto, Disposición: izquierda-->
+    </footer>
+    <script src="assets/js/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .logo-img {
+            /* tamaño del logo */
+            width: 48px;
+            height: auto;
+        }
+
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 40px;
+            color: #0A2540;
+        }
+
+        section {
+            background-color: #0A2540;
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            color: #f2f2f2;
+        }
+
+        p {
+            font-size: 20px;
+            color: #f2f2f2;
+        }
+
+        .hero-img {
+            width: 350px;
+            max-width: 100%;
+            height: auto;
+            margin: 30px auto;
+            display: block;
+            border-radius: 10px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-login {
+            color: #0A2540;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        footer {
+            color: #0A2540;
+        }

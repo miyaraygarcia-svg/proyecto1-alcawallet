@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/stylestrans.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&family=Montserrat:wght@700&display=swap"
+        rel="stylesheet">
+
+    <title>Alke Wallet/Transacciones</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light"> <!-- cambiar el color -->
+            <div class="container px-4">
+                <a class="navbar-brand d-flex align-items-center" href="menu.html">
+                    <img src="assets/imagenes/AlkeW.png" alt="Logo Alke Wallet" class="logo-img me-2"> <span
+                        class="brand-name">Alke Wallet</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="menu.html">Menú</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="deposit.html">Depositar</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="sendmoney.html"> Enviar Dinero</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="transactions.html">Transacciones</a>
+                        </li>
+
+                    </ul>
+                    <form class="d-flex ms-3">
+                        <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+                        <button class="btn btn-outline-light" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <section class="text-center mb-5">
+            <h1 class="mb-3">Últimos movimientos</h1>
+            <P class="mb-lg-0">Aquí puedes ver el historial de tus transacciones</P>
+            <p class="text-center">Saldo actual: $<span id="saldoFinal">200000</span></p>
+          
+        </section>
+
+        <section>
+            <h2 class="text-center mb4"> Historial</h2>
+
+            <div class="card shadow-sm">  
+        
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover aling-middle text-center mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Destinatario</th>
+                                    <th>Fecha</th>
+                                    <th>Banco</th>
+                                    <th>Detalle</th>
+                                    <th>Monto</th>
+                                </tr>
+                            </thead>
+
+
+                            <tbody id="tablaMovimientos">
+
+                                <tr>
+                                    <td>Cindy</td>
+                                    <td>01/07/2025</td>
+                                    <td>Banco H</td>
+                                    <td>Pago</td>
+                                    <td>$5.000</td>
+                                </tr>
+                                <tr>
+                                    <td>Roxana</td>
+                                    <td>09/01/2025</td>
+                                    <td>Banco Z</td>
+                                    <td>Transferencia</td>
+                                    <td>$100.000</td>
+                                </tr>
+                                <tr>
+                                    <td>Louis</td>
+                                    <td>10/12/2025</td>
+                                    <td>Banco 1D</td>
+                                    <td>Deposito</td>
+                                    <td>$15.000</td>
+                                </tr>
+                                <tr>
+                                    <td>Pedro</td>
+                                    <td>25/09/2025</td>
+                                    <td>Banco M</td>
+                                    <td>Pago</td>
+                                    <td>$250.000</td>
+                                </tr>
+                                <tr>
+                                    <td>María</td>
+                                    <td>02/02/2026</td>
+                                    <td>Banco Chile</td>
+                                    <td>Deposito</td>
+                                    <td>$75.000</td>
+                                </tr>
+                                <tr>
+                                    <td>Andrés</td>
+                                    <td>15/01/2026</td>
+                                    <td>Banco Estado</td>
+                                    <td>Transferencia</td>
+                                    <td>$12.000</td>
+                                </tr>
+                                <tr>
+                                    <td>Valentina</td>
+                                    <td>20/12/2025</td>
+                                    <td>Banco Santander</td>
+                                    <td>Pago</td>
+                                    <td>$98.000</td>
+                                </tr>
+                                <tr>
+                                    <td>Jorge</td>
+                                    <td>05/11/2025</td>
+                                    <td>Banco BCI</td>
+                                    <td>Pago</td>
+                                    <td>$45.000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <footer>
+        &copy;2026 Alke Wallet
+    </footer>
+
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="assets/js/transactions.js"></script>
+</body>
+
+</html>

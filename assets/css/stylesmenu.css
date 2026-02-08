@@ -1,0 +1,94 @@
+      body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f2f2f2
+        }
+
+        .logo-img {
+            width: 50px;
+            /* prueba 40–60 */
+            height: auto;
+        }
+
+        .brand-name {
+            font-size: 40px;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+            color: #0A2540;
+        }
+
+
+        .navbar .nav-link {
+            font-size: 18px;
+            /* prueba 18–20 */
+            color: #0A2540 !important;
+        }
+
+        /* Link activo */
+        .navbar .nav-link.active {
+            color: #ffd166 !important;
+            /* amarillo suave */
+            font-weight: 600;
+        }
+
+        /* Hover (cuando pasas el mouse) */
+        .navbar .nav-link:hover {
+            color: #f2f2f2 !important;
+        }
+
+        h1 {
+            font-size: 40px;
+            font-family: 'Montserrat', sans-serif;
+            color: #0A2540;
+            padding: 20px;
+        }
+
+        h2 {
+            font-size: 32px;
+            font-family: 'Montserrat', sans-serif;
+            color: #0A2540;
+        }
+
+        p {
+            font-family: 'Roboto', sans-serif;
+            font-size: 20px;
+            color: #0A2540;
+        }
+
+        .card {
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card-icon {
+            width: 70px;
+            height: 70px;
+            background-color: #f0f0f0;
+            border-radius: 8px;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            /* CENTRO vertical */
+            justify-content: center;
+            /* CENTRO horizontal */
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-icon i {
+            font-size: 100px;
+            /* tamaño real del ícono */
+            color: #0A2540;
+        }
+
+        footer {
+            font-size: 14px;
+            color: #0A2540;
+            text-align: center;
+            margin-top: 20px;
+
+        }

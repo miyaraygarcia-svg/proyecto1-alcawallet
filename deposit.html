@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/stylesdeposit.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&family=Montserrat:wght@700&display=swap"
+        rel="stylesheet">
+
+    <title>Alke Wallet/Deposito</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light"> <!-- cambiar el color -->
+            <div class="container px-4">
+                <a class="navbar-brand d-flex align-items-center" href="menu.html">
+                    <img src="assets/imagenes/AlkeW.png" alt="Logo Alke Wallet" class="logo-img me-2"> <span
+                        class="brand-name">Alke Wallet</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="menu.html">Menú</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="deposit.html">Depositar</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sendmoney.html"> Enviar Dinero</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="transactions.html"> Transacciones</a>
+                        </li>
+
+                    </ul>
+                    <form class="d-flex ms-3">
+                        <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+                        <button class="btn btn-outline-light" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+        <section>
+            <h1 class="text-center mt-3"> Depositar</h1>
+        </section>
+
+        <section class="container my-5">
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <div class="card card-datos">
+                        <div class="card-body">
+                            <h2 class="card-title text-white">Datos del cliente</h2>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item bg-transparent text-white">Nombre: Miyaray Garcia</li>
+                                <li class="list-group-item bg-transparent text-white">Tipo de cuenta: Corriente</li>
+                                <li class="list-group-item bg-transparent text-white"> Saldo: $<span id="saldo">200000</span> </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card card-deposito">
+                        <div class="card-body">
+                            <h3 class="card-title text-center">Depósitos</h3>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="monto" class="form-label">Ingrese el monto a depositar</label>
+                                    <input type="number" class="form-control" id="monto" name="monto"
+                                        placeholder="Ingrese monto" required>
+                                </div>
+
+                                <div class="text-end">
+                                    <button type="button" class="btn btn-primary" id="btnDepositar">
+                                        Depositar
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        &copy;2026 Alke Wallet
+        <!-- Tamaño: - 12px y 14px (luego en css se puede alternar el tamaño) , Fuente: Roboto, Disposición: izquierda-->
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="assets/js/deposit.js"></script>
+</body>
+
+</html>

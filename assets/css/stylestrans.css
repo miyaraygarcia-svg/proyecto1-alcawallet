@@ -1,0 +1,80 @@
+    body {
+        font-family: 'Roboto', sans-serif;
+        background-color: #f2f2f2;
+    }
+
+    .logo-img {
+        width: 50px;
+        /* prueba 40–60 */
+        height: auto;
+    }
+
+    .brand-name {
+        font-size: 40px;
+        font-weight: 700;
+        font-family: 'Montserrat', sans-serif;
+        color: #f2f2f2;
+    }
+
+    /* Color de fondo de la navbar */
+    .navbar {
+        background-color: #0A2540 !important;
+
+    }
+
+    .navbar .nav-link {
+        font-size: 18px;
+        /* prueba 18–20 */
+        color: #f2f2f2 !important;
+
+    }
+
+    /* Link activo */
+    .navbar .nav-link.active {
+        color: #ffd166 !important;
+        /* amarillo suave */
+        font-weight: 600;
+    }
+
+    /* Hover (cuando pasas el mouse) */
+    .navbar .nav-link:hover {
+        color: #0A2540 !important;
+    }
+
+    h1 {
+        font-size: 40px;
+        font-family: 'Montserrat', sans-serif;
+        color: #0A2540;
+        letter-spacing: 0.5px;
+        padding: 20px;
+
+    }
+
+    h2 {
+        font-size: 32px;
+        font-family: 'Montserrat', sans-serif;
+        color: #0A2540;
+        letter-spacing: 0.3px;
+
+    }
+
+    p {
+        font-family: 'Roboto', sans-serif;
+        font-size: 20px;
+        color: #0A2540;
+        max-width: 600px;
+        margin: 10px auto;
+
+    }
+
+    .card {
+        border-radius: 12px;
+    }
+
+    footer {
+        font-size: 14px;
+        color: #0A2540;
+        text-align: center;
+        margin-top: 20px;
+
+    }

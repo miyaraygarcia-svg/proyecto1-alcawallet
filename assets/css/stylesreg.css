@@ -1,0 +1,41 @@
+ body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0A2540;
+        }
+
+        .logo-img {
+            /* tamaño del logo */
+            width: 48px;
+            height: auto;
+        }
+
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 40px;
+            color: #f2f2f2;
+        }
+
+        section {
+            background-color: #f2f2f2;
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            color: #0A2540;
+        }
+
+        p {
+            font-size: 20px;
+            color: #0A2540;
+        }
+
+        .btn-primary {
+            background-color: #0a2540;
+            border: none;
+        }
+
+
+        footer {
+            color: #f2f2f2;
+        }

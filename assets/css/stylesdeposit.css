@@ -1,0 +1,119 @@
+  body {
+        font-family: 'Roboto', sans-serif;
+        background-color: #f2f2f2;
+    }
+
+    .logo-img {
+        width: 50px;
+        /* prueba 40–60 */
+        height: auto;
+    }
+
+    .brand-name {
+        font-size: 40px;
+        font-weight: 700;
+        font-family: 'Montserrat', sans-serif;
+        color: #f2f2f2;
+    }
+
+    /* Color de fondo de la navbar */
+    .navbar {
+        background-color: #0A2540 !important;
+    }
+
+    .navbar .nav-link {
+        font-size: 18px;
+        /* prueba 18–20 */
+        color: #f2f2f2 !important;
+
+    }
+
+    /* Link activo */
+    .navbar .nav-link.active {
+        color: #ffd166 !important;
+        /* amarillo suave */
+        font-weight: 600;
+    }
+
+    /* Hover (cuando pasas el mouse) */
+    .navbar .nav-link:hover {
+        color: #0A2540 !important;
+    }
+
+    h1 {
+        font-size: 40px;
+        font-family: 'Montserrat', sans-serif;
+        color: #0A2540;
+        padding: 20px;
+    }
+
+    /* COLOR BASE */
+    :root {
+        --azul-alke: #0A2540;
+    }
+
+    /* CARD DATOS CLIENTE */
+    .card-datos {
+        background-color: var(--azul-alke);
+        border: none;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 32px;
+        font-family: 'Montserrat', sans-serif;
+        color: #0A2540;
+    }
+
+    p {
+        font-family: 'Roboto', sans-serif;
+        font-size: 20px;
+        color: #0A2540;
+
+    }
+
+    /* Quitar bordes de los items */
+    .card-datos .list-group-item {
+        border: none;
+        font-size: 18px;
+    }
+
+    /* CARD FORMULARIO */
+    .card-deposito {
+        background-color: #f2f2f2;
+        border: 2px solid var(--azul-alke);
+        border-radius: 10px;
+        color: var(--azul-alke);
+    }
+
+    /* Labels del formulario */
+    .card-deposito .form-label {
+        color: var(--azul-alke);
+        font-weight: 500;
+    }
+
+    /* Input */
+    .card-deposito .form-control {
+        border: 1px solid var(--azul-alke);
+    }
+
+    /* BOTÓN */
+
+    .btn-primary {
+        background-color: var(--azul-alke);
+        color: #f2f2f2;
+        border: none;
+    }
+
+    .btn-primary:hover {
+        background-color: #f2f2f2
+    }
+
+
+    footer {
+        font-size: 14px;
+        color: #0A2540;
+        text-align: center;
+        margin-top: 20px;
+
+    }
